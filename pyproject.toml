@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saas-project-indexer"
+version = "2.0.0"
+description = "Local desktop Product Vault indexer for SaaS projects, documentation, branding, UI assets, prototypes, and launch stages."
+requires-python = ">=3.10"
+authors = [{name = "Abhi Pat"}]
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6"]
+
+[project.scripts]
+saas-project-indexer = "saas_project_indexer.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["saas_project_indexer*"]

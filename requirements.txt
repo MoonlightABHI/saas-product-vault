@@ -1,0 +1,3 @@
+# Runtime dependencies: none. The app uses Python standard library only.
+# For building a standalone desktop executable, install:
+# pyinstaller>=6
